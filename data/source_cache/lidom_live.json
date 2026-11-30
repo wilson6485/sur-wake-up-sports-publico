@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "fetched_at_utc": "2026-11-29T18:09:40.229218+00:00",
+  "fetched_at_utc": "2026-11-30T00:05:34.822744+00:00",
   "source_name": "MLB Stats API · LIDOM (liga 131)",
   "source_url": "https://statsapi.mlb.com/api/v1/schedule",
   "local_date": "2026-11-29",
@@ -43,10 +43,10 @@
       "local_game_date": "2026-11-29",
       "away": "LIC",
       "home": "ESC",
-      "state": "scheduled",
-      "away_score": null,
-      "home_score": null,
-      "detail": "Hora RD: 05:00 PM",
+      "state": "live",
+      "away_score": 4,
+      "home_score": 5,
+      "detail": "Bottom 8th",
       "game_pk": 851480
     },
     {
@@ -54,10 +54,10 @@
       "local_game_date": "2026-11-29",
       "away": "GIG",
       "home": "EST",
-      "state": "scheduled",
-      "away_score": null,
-      "home_score": null,
-      "detail": "Hora RD: 05:00 PM",
+      "state": "live",
+      "away_score": 6,
+      "home_score": 3,
+      "detail": "Bottom 7th",
       "game_pk": 851520
     },
     {
@@ -65,10 +65,10 @@
       "local_game_date": "2026-11-29",
       "away": "TOR",
       "home": "AGU",
-      "state": "scheduled",
-      "away_score": null,
-      "home_score": null,
-      "detail": "Hora RD: 05:00 PM",
+      "state": "final",
+      "away_score": 0,
+      "home_score": 4,
+      "detail": "Final",
       "game_pk": 851550
     }
   ],
@@ -107,19 +107,19 @@
     },
     {
       "team": "AGU",
-      "wins": 13,
+      "wins": 14,
       "losses": 20,
-      "pct": 0.394,
-      "streak": "W1",
-      "games_back": "6.0"
+      "pct": 0.412,
+      "streak": "W2",
+      "games_back": "5.5"
     },
     {
       "team": "TOR",
       "wins": 13,
-      "losses": 20,
-      "pct": 0.394,
-      "streak": "W2",
-      "games_back": "6.0"
+      "losses": 21,
+      "pct": 0.382,
+      "streak": "L1",
+      "games_back": "6.5"
     }
   ],
   "standings_complete": true,
