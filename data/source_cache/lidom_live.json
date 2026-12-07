@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "fetched_at_utc": "2026-12-07T00:36:27.163010+00:00",
+  "fetched_at_utc": "2026-12-07T08:53:39.093983+00:00",
   "source_name": "MLB Stats API · LIDOM (liga 131)",
   "source_url": "https://statsapi.mlb.com/api/v1/schedule",
-  "local_date": "2026-12-06",
+  "local_date": "2026-12-07",
   "games": [
     {
       "date": "07/12/2026 07:00 PM",
@@ -37,6 +37,39 @@
       "home_score": null,
       "detail": "Hora RD: 07:30 PM",
       "game_pk": 851530
+    },
+    {
+      "date": "08/12/2026 07:30 PM",
+      "local_game_date": "2026-12-08",
+      "away": "GIG",
+      "home": "LIC",
+      "state": "scheduled",
+      "away_score": null,
+      "home_score": null,
+      "detail": "Hora RD: 07:30 PM",
+      "game_pk": 851445
+    },
+    {
+      "date": "08/12/2026 07:30 PM",
+      "local_game_date": "2026-12-08",
+      "away": "ESC",
+      "home": "EST",
+      "state": "scheduled",
+      "away_score": null,
+      "home_score": null,
+      "detail": "Hora RD: 07:30 PM",
+      "game_pk": 851529
+    },
+    {
+      "date": "08/12/2026 07:30 PM",
+      "local_game_date": "2026-12-08",
+      "away": "TOR",
+      "home": "AGU",
+      "state": "scheduled",
+      "away_score": null,
+      "home_score": null,
+      "detail": "Hora RD: 07:30 PM",
+      "game_pk": 851546
     }
   ],
   "standings": [
