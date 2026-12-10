@@ -1,52 +1,19 @@
 {
   "schema_version": 1,
-  "fetched_at_utc": "2026-12-09T18:03:40.215906+00:00",
+  "fetched_at_utc": "2026-12-10T07:32:12.332049+00:00",
   "source_name": "MLB Stats API · LIDOM (liga 131)",
   "source_url": "https://statsapi.mlb.com/api/v1/schedule",
-  "local_date": "2026-12-09",
+  "local_date": "2026-12-10",
   "games": [
-    {
-      "date": "08/12/2026 07:30 PM",
-      "local_game_date": "2026-12-08",
-      "away": "GIG",
-      "home": "LIC",
-      "state": "final",
-      "away_score": 3,
-      "home_score": 4,
-      "detail": "Final",
-      "game_pk": 851445
-    },
-    {
-      "date": "08/12/2026 07:30 PM",
-      "local_game_date": "2026-12-08",
-      "away": "ESC",
-      "home": "EST",
-      "state": "final",
-      "away_score": 2,
-      "home_score": 7,
-      "detail": "Final",
-      "game_pk": 851529
-    },
-    {
-      "date": "08/12/2026 07:30 PM",
-      "local_game_date": "2026-12-08",
-      "away": "TOR",
-      "home": "AGU",
-      "state": "final",
-      "away_score": 4,
-      "home_score": 0,
-      "detail": "Final",
-      "game_pk": 851546
-    },
     {
       "date": "09/12/2026 07:00 PM",
       "local_game_date": "2026-12-09",
       "away": "LIC",
       "home": "GIG",
-      "state": "scheduled",
-      "away_score": null,
-      "home_score": null,
-      "detail": "Hora RD: 07:00 PM",
+      "state": "final",
+      "away_score": 7,
+      "home_score": 8,
+      "detail": "Final",
       "game_pk": 851496
     },
     {
@@ -54,10 +21,10 @@
       "local_game_date": "2026-12-09",
       "away": "EST",
       "home": "ESC",
-      "state": "scheduled",
-      "away_score": null,
-      "home_score": null,
-      "detail": "Hora RD: 07:15 PM",
+      "state": "final",
+      "away_score": 11,
+      "home_score": 8,
+      "detail": "Final",
       "game_pk": 851468
     },
     {
@@ -65,61 +32,94 @@
       "local_game_date": "2026-12-09",
       "away": "AGU",
       "home": "TOR",
+      "state": "final",
+      "away_score": 13,
+      "home_score": 9,
+      "detail": "Final",
+      "game_pk": 851423
+    },
+    {
+      "date": "11/12/2026 07:00 PM",
+      "local_game_date": "2026-12-11",
+      "away": "EST",
+      "home": "GIG",
+      "state": "scheduled",
+      "away_score": null,
+      "home_score": null,
+      "detail": "Hora RD: 07:00 PM",
+      "game_pk": 851495
+    },
+    {
+      "date": "11/12/2026 07:30 PM",
+      "local_game_date": "2026-12-11",
+      "away": "ESC",
+      "home": "TOR",
       "state": "scheduled",
       "away_score": null,
       "home_score": null,
       "detail": "Hora RD: 07:30 PM",
-      "game_pk": 851423
+      "game_pk": 851427
+    },
+    {
+      "date": "11/12/2026 07:30 PM",
+      "local_game_date": "2026-12-11",
+      "away": "AGU",
+      "home": "LIC",
+      "state": "scheduled",
+      "away_score": null,
+      "home_score": null,
+      "detail": "Hora RD: 07:30 PM",
+      "game_pk": 851444
     }
   ],
   "standings": [
     {
       "team": "EST",
-      "wins": 23,
+      "wins": 24,
       "losses": 16,
-      "pct": 0.59,
-      "streak": "W1",
+      "pct": 0.6,
+      "streak": "W2",
       "games_back": "—"
     },
     {
       "team": "LIC",
       "wins": 22,
-      "losses": 17,
-      "pct": 0.564,
-      "streak": "W2",
-      "games_back": "1.0"
-    },
-    {
-      "team": "ESC",
-      "wins": 21,
       "losses": 18,
-      "pct": 0.538,
+      "pct": 0.55,
       "streak": "L1",
       "games_back": "2.0"
     },
     {
-      "team": "GIG",
-      "wins": 19,
-      "losses": 20,
-      "pct": 0.487,
+      "team": "ESC",
+      "wins": 21,
+      "losses": 19,
+      "pct": 0.525,
       "streak": "L2",
+      "games_back": "3.0"
+    },
+    {
+      "team": "GIG",
+      "wins": 20,
+      "losses": 20,
+      "pct": 0.5,
+      "streak": "W1",
       "games_back": "4.0"
     },
     {
       "team": "AGU",
-      "wins": 17,
+      "wins": 18,
       "losses": 22,
-      "pct": 0.436,
-      "streak": "L1",
+      "pct": 0.45,
+      "streak": "W1",
       "games_back": "6.0"
     },
     {
       "team": "TOR",
       "wins": 15,
-      "losses": 24,
-      "pct": 0.385,
-      "streak": "W1",
-      "games_back": "8.0"
+      "losses": 25,
+      "pct": 0.375,
+      "streak": "L1",
+      "games_back": "9.0"
     }
   ],
   "standings_complete": true,
