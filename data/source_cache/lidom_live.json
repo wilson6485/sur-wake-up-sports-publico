@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "fetched_at_utc": "2026-12-15T12:54:00.724358+00:00",
+  "fetched_at_utc": "2026-12-16T06:11:06.392137+00:00",
   "source_name": "MLB Stats API · LIDOM (liga 131)",
   "source_url": "https://statsapi.mlb.com/api/v1/schedule",
-  "local_date": "2026-12-15",
+  "local_date": "2026-12-16",
   "games": [
     {
       "date": "15/12/2026 07:15 PM",
       "local_game_date": "2026-12-15",
       "away": "GIG",
       "home": "ESC",
-      "state": "scheduled",
-      "away_score": null,
-      "home_score": null,
-      "detail": "Hora RD: 07:15 PM",
+      "state": "final",
+      "away_score": 2,
+      "home_score": 7,
+      "detail": "Final",
       "game_pk": 851472
     },
     {
@@ -21,10 +21,10 @@
       "local_game_date": "2026-12-15",
       "away": "LIC",
       "home": "TOR",
-      "state": "scheduled",
-      "away_score": null,
-      "home_score": null,
-      "detail": "Hora RD: 07:30 PM",
+      "state": "final",
+      "away_score": 8,
+      "home_score": 2,
+      "detail": "Final",
       "game_pk": 851417
     },
     {
@@ -32,10 +32,10 @@
       "local_game_date": "2026-12-15",
       "away": "EST",
       "home": "AGU",
-      "state": "scheduled",
-      "away_score": null,
-      "home_score": null,
-      "detail": "Hora RD: 07:30 PM",
+      "state": "final",
+      "away_score": 4,
+      "home_score": 1,
+      "detail": "Final",
       "game_pk": 851533
     },
     {
@@ -75,51 +75,51 @@
   "standings": [
     {
       "team": "EST",
-      "wins": 27,
+      "wins": 28,
       "losses": 16,
-      "pct": 0.628,
-      "streak": "W5",
+      "pct": 0.636,
+      "streak": "W6",
       "games_back": "—"
     },
     {
       "team": "ESC",
-      "wins": 23,
+      "wins": 24,
       "losses": 20,
-      "pct": 0.535,
-      "streak": "L1",
+      "pct": 0.545,
+      "streak": "W1",
       "games_back": "4.0"
     },
     {
       "team": "LIC",
-      "wins": 22,
+      "wins": 23,
       "losses": 21,
-      "pct": 0.512,
-      "streak": "L4",
+      "pct": 0.523,
+      "streak": "W1",
       "games_back": "5.0"
     },
     {
       "team": "AGU",
       "wins": 21,
-      "losses": 22,
-      "pct": 0.488,
-      "streak": "W4",
-      "games_back": "6.0"
+      "losses": 23,
+      "pct": 0.477,
+      "streak": "L1",
+      "games_back": "7.0"
     },
     {
       "team": "GIG",
       "wins": 20,
-      "losses": 23,
-      "pct": 0.465,
-      "streak": "L3",
-      "games_back": "7.0"
+      "losses": 24,
+      "pct": 0.455,
+      "streak": "L4",
+      "games_back": "8.0"
     },
     {
       "team": "TOR",
       "wins": 16,
-      "losses": 27,
-      "pct": 0.372,
-      "streak": "W1",
-      "games_back": "11.0"
+      "losses": 28,
+      "pct": 0.364,
+      "streak": "L1",
+      "games_back": "12.0"
     }
   ],
   "standings_complete": true,
