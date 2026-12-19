@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "fetched_at_utc": "2026-12-19T02:38:26.507636+00:00",
+  "fetched_at_utc": "2026-12-19T08:32:03.861533+00:00",
   "source_name": "MLB Stats API · LIDOM (liga 131)",
   "source_url": "https://statsapi.mlb.com/api/v1/schedule",
-  "local_date": "2026-12-18",
+  "local_date": "2026-12-19",
   "games": [
     {
       "date": "18/12/2026 07:15 PM",
       "local_game_date": "2026-12-18",
       "away": "GIG",
       "home": "TOR",
-      "state": "live",
-      "away_score": 3,
-      "home_score": 3,
-      "detail": "Top 10th",
+      "state": "final",
+      "away_score": 5,
+      "home_score": 9,
+      "detail": "Final",
       "game_pk": 851418
     },
     {
@@ -21,10 +21,10 @@
       "local_game_date": "2026-12-18",
       "away": "EST",
       "home": "ESC",
-      "state": "live",
-      "away_score": 6,
-      "home_score": 6,
-      "detail": "Bottom 7th",
+      "state": "final",
+      "away_score": 8,
+      "home_score": 10,
+      "detail": "Final",
       "game_pk": 851471
     },
     {
@@ -32,10 +32,10 @@
       "local_game_date": "2026-12-18",
       "away": "LIC",
       "home": "AGU",
-      "state": "live",
-      "away_score": 3,
+      "state": "final",
+      "away_score": 5,
       "home_score": 7,
-      "detail": "Bottom 8th",
+      "detail": "Final",
       "game_pk": 851534
     },
     {
@@ -70,6 +70,39 @@
       "home_score": null,
       "detail": "Hora RD: 07:00 PM",
       "game_pk": 851512
+    },
+    {
+      "date": "20/12/2026 05:00 PM",
+      "local_game_date": "2026-12-20",
+      "away": "AGU",
+      "home": "ESC",
+      "state": "scheduled",
+      "away_score": null,
+      "home_score": null,
+      "detail": "Hora RD: 05:00 PM",
+      "game_pk": 851469
+    },
+    {
+      "date": "20/12/2026 05:00 PM",
+      "local_game_date": "2026-12-20",
+      "away": "TOR",
+      "home": "GIG",
+      "state": "scheduled",
+      "away_score": null,
+      "home_score": null,
+      "detail": "Hora RD: 05:00 PM",
+      "game_pk": 851492
+    },
+    {
+      "date": "20/12/2026 05:00 PM",
+      "local_game_date": "2026-12-20",
+      "away": "LIC",
+      "home": "EST",
+      "state": "scheduled",
+      "away_score": null,
+      "home_score": null,
+      "detail": "Hora RD: 05:00 PM",
+      "game_pk": 851513
     }
   ],
   "standings": [
