@@ -1,52 +1,19 @@
 {
   "schema_version": 1,
-  "fetched_at_utc": "2026-12-20T00:01:36.538843+00:00",
+  "fetched_at_utc": "2026-12-20T04:43:18.275042+00:00",
   "source_name": "MLB Stats API · LIDOM (liga 131)",
   "source_url": "https://statsapi.mlb.com/api/v1/schedule",
-  "local_date": "2026-12-19",
+  "local_date": "2026-12-20",
   "games": [
-    {
-      "date": "18/12/2026 07:15 PM",
-      "local_game_date": "2026-12-18",
-      "away": "GIG",
-      "home": "TOR",
-      "state": "final",
-      "away_score": 5,
-      "home_score": 9,
-      "detail": "Final",
-      "game_pk": 851418
-    },
-    {
-      "date": "18/12/2026 07:15 PM",
-      "local_game_date": "2026-12-18",
-      "away": "EST",
-      "home": "ESC",
-      "state": "final",
-      "away_score": 8,
-      "home_score": 10,
-      "detail": "Final",
-      "game_pk": 851471
-    },
-    {
-      "date": "18/12/2026 07:15 PM",
-      "local_game_date": "2026-12-18",
-      "away": "LIC",
-      "home": "AGU",
-      "state": "final",
-      "away_score": 5,
-      "home_score": 7,
-      "detail": "Final",
-      "game_pk": 851534
-    },
     {
       "date": "19/12/2026 07:00 PM",
       "local_game_date": "2026-12-19",
       "away": "LIC",
       "home": "ESC",
-      "state": "live",
-      "away_score": 0,
-      "home_score": 2,
-      "detail": "Bottom 3rd",
+      "state": "final",
+      "away_score": 2,
+      "home_score": 5,
+      "detail": "Final",
       "game_pk": 851470
     },
     {
@@ -54,10 +21,10 @@
       "local_game_date": "2026-12-19",
       "away": "AGU",
       "home": "GIG",
-      "state": "live",
-      "away_score": 2,
-      "home_score": 1,
-      "detail": "Top 3rd",
+      "state": "final",
+      "away_score": 10,
+      "home_score": 2,
+      "detail": "Final",
       "game_pk": 851493
     },
     {
@@ -65,10 +32,10 @@
       "local_game_date": "2026-12-19",
       "away": "TOR",
       "home": "EST",
-      "state": "live",
-      "away_score": 8,
-      "home_score": 0,
-      "detail": "Bottom 2nd",
+      "state": "final",
+      "away_score": 12,
+      "home_score": 6,
+      "detail": "Final",
       "game_pk": 851512
     },
     {
@@ -103,6 +70,39 @@
       "home_score": null,
       "detail": "Hora RD: 05:00 PM",
       "game_pk": 851513
+    },
+    {
+      "date": "21/12/2026 07:15 PM",
+      "local_game_date": "2026-12-21",
+      "away": "GIG",
+      "home": "TOR",
+      "state": "scheduled",
+      "away_score": null,
+      "home_score": null,
+      "detail": "Hora RD: 07:15 PM",
+      "game_pk": 851419
+    },
+    {
+      "date": "21/12/2026 07:15 PM",
+      "local_game_date": "2026-12-21",
+      "away": "EST",
+      "home": "LIC",
+      "state": "scheduled",
+      "away_score": null,
+      "home_score": null,
+      "detail": "Hora RD: 07:15 PM",
+      "game_pk": 851442
+    },
+    {
+      "date": "21/12/2026 07:15 PM",
+      "local_game_date": "2026-12-21",
+      "away": "ESC",
+      "home": "AGU",
+      "state": "scheduled",
+      "away_score": null,
+      "home_score": null,
+      "detail": "Hora RD: 07:15 PM",
+      "game_pk": 851535
     }
   ],
   "standings": [
