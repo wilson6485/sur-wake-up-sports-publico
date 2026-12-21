@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "fetched_at_utc": "2026-12-20T22:46:06.343424+00:00",
+  "fetched_at_utc": "2026-12-21T01:35:01.212159+00:00",
   "source_name": "MLB Stats API · LIDOM (liga 131)",
   "source_url": "https://statsapi.mlb.com/api/v1/schedule",
   "local_date": "2026-12-20",
@@ -43,10 +43,10 @@
       "local_game_date": "2026-12-20",
       "away": "AGU",
       "home": "ESC",
-      "state": "live",
+      "state": "final",
       "away_score": 9,
-      "home_score": 1,
-      "detail": "Bottom 5th",
+      "home_score": 3,
+      "detail": "Final",
       "game_pk": 851469
     },
     {
@@ -54,10 +54,10 @@
       "local_game_date": "2026-12-20",
       "away": "TOR",
       "home": "GIG",
-      "state": "live",
+      "state": "final",
       "away_score": 1,
-      "home_score": 5,
-      "detail": "Bottom 5th",
+      "home_score": 7,
+      "detail": "Final",
       "game_pk": 851492
     },
     {
@@ -65,10 +65,10 @@
       "local_game_date": "2026-12-20",
       "away": "LIC",
       "home": "EST",
-      "state": "live",
-      "away_score": 8,
-      "home_score": 2,
-      "detail": "Top 5th",
+      "state": "final",
+      "away_score": 14,
+      "home_score": 6,
+      "detail": "Final",
       "game_pk": 851513
     },
     {
