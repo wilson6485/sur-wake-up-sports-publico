@@ -1,41 +1,19 @@
 {
   "schema_version": 1,
-  "fetched_at_utc": "2026-12-29T02:33:16.699923+00:00",
+  "fetched_at_utc": "2026-12-29T09:56:37.703213+00:00",
   "source_name": "MLB Stats API · LIDOM (liga 131)",
   "source_url": "https://statsapi.mlb.com/api/v1/schedule",
-  "local_date": "2026-12-28",
+  "local_date": "2026-12-29",
   "games": [
-    {
-      "date": "27/12/2026 05:00 PM",
-      "local_game_date": "2026-12-27",
-      "away": "ESC",
-      "home": "LIC",
-      "state": "final",
-      "away_score": 7,
-      "home_score": 4,
-      "detail": "Final",
-      "game_pk": 876312
-    },
-    {
-      "date": "27/12/2026 05:00 PM",
-      "local_game_date": "2026-12-27",
-      "away": "AGU",
-      "home": "EST",
-      "state": "final",
-      "away_score": 1,
-      "home_score": 5,
-      "detail": "Final",
-      "game_pk": 876321
-    },
     {
       "date": "28/12/2026 07:15 PM",
       "local_game_date": "2026-12-28",
       "away": "EST",
       "home": "ESC",
-      "state": "live",
+      "state": "final",
       "away_score": 3,
-      "home_score": 1,
-      "detail": "Top 7th",
+      "home_score": 4,
+      "detail": "Final",
       "game_pk": 876320
     },
     {
@@ -43,10 +21,10 @@
       "local_game_date": "2026-12-28",
       "away": "LIC",
       "home": "AGU",
-      "state": "live",
-      "away_score": 5,
-      "home_score": 9,
-      "detail": "Top 7th",
+      "state": "final",
+      "away_score": 6,
+      "home_score": 10,
+      "detail": "Final",
       "game_pk": 876319
     },
     {
@@ -70,6 +48,28 @@
       "home_score": null,
       "detail": "Hora RD: 07:30 PM",
       "game_pk": 876317
+    },
+    {
+      "date": "30/12/2026 07:30 PM",
+      "local_game_date": "2026-12-30",
+      "away": "ESC",
+      "home": "AGU",
+      "state": "scheduled",
+      "away_score": null,
+      "home_score": null,
+      "detail": "Hora RD: 07:30 PM",
+      "game_pk": 876315
+    },
+    {
+      "date": "30/12/2026 07:30 PM",
+      "local_game_date": "2026-12-30",
+      "away": "EST",
+      "home": "LIC",
+      "state": "scheduled",
+      "away_score": null,
+      "home_score": null,
+      "detail": "Hora RD: 07:30 PM",
+      "game_pk": 876316
     }
   ],
   "standings": [
