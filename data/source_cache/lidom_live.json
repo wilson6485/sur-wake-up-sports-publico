@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "fetched_at_utc": "2026-12-30T23:11:42.026830+00:00",
+  "fetched_at_utc": "2026-12-31T03:41:24.307603+00:00",
   "source_name": "MLB Stats API · LIDOM (liga 131)",
   "source_url": "https://statsapi.mlb.com/api/v1/schedule",
   "local_date": "2026-12-30",
@@ -32,10 +32,10 @@
       "local_game_date": "2026-12-30",
       "away": "ESC",
       "home": "AGU",
-      "state": "scheduled",
-      "away_score": null,
-      "home_score": null,
-      "detail": "Hora RD: 07:30 PM",
+      "state": "final",
+      "away_score": 3,
+      "home_score": 4,
+      "detail": "Final",
       "game_pk": 876315
     },
     {
@@ -43,10 +43,10 @@
       "local_game_date": "2026-12-30",
       "away": "EST",
       "home": "LIC",
-      "state": "scheduled",
-      "away_score": null,
-      "home_score": null,
-      "detail": "Hora RD: 07:30 PM",
+      "state": "live",
+      "away_score": 6,
+      "home_score": 5,
+      "detail": "Bottom 9th",
       "game_pk": 876316
     }
   ],
